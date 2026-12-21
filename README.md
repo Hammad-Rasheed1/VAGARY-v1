@@ -66,6 +66,10 @@ yarn lint
 yarn test
 ```
 
+## Development and release safety
+
+This is a local-development prototype. The Android release build configuration currently uses debug signing; do not publish it as a production release. Configure an approved release signing process, keep credentials outside Git, and verify the native builds before distribution.
+
 ## Known limitations and next steps
 
 - Screen assets use repository-relative paths; a full native build still needs verification.
