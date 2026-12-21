@@ -14,17 +14,14 @@ import {useNavigation} from '@react-navigation/native';
 const VerifyOTPacc = () => {
   const navigation = useNavigation();
   const [timer, setTimer] = useState(60);
-  const [showResend, setShowResend] = useState(false);
   const [modalVisible, setModalVisible] = useState(false);
 
   useEffect(() => {
     if (timer > 0) {
       const interval = setInterval(() => {
-        setTimer(prevTimer => prevTimer - 1);
+        setTimer(prevTimer => Math.max(0, prevTimer - 1));
       }, 1000);
       return () => clearInterval(interval);
-    } else {
-      setShowResend(true);
     }
   }, [timer]);
 
@@ -84,10 +81,12 @@ const VerifyOTPacc = () => {
         </LinearGradient>
       </TouchableOpacity>
 
-      {!showResend ? (
+      {timer > 0 ? (
         <Text style={styles.resendTimer}>Send again in {timer} seconds</Text>
       ) : (
-        <TouchableOpacity style={styles.resendButtonContainer}>
+        <TouchableOpacity
+          style={styles.resendButtonContainer}
+          onPress={() => setTimer(60)}>
           <Text style={styles.resendButtonText}>Resend Code</Text>
         </TouchableOpacity>
       )}

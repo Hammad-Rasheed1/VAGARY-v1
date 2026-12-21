@@ -13,16 +13,13 @@ import {useNavigation} from '@react-navigation/native';
 const VerifyOTP = () => {
   const navigation = useNavigation();
   const [timer, setTimer] = useState(10);
-  const [showResend, setShowResend] = useState(false);
 
   useEffect(() => {
     if (timer > 0) {
       const interval = setInterval(() => {
-        setTimer(prevTimer => prevTimer - 1);
-      }, 60000);
+        setTimer(prevTimer => Math.max(0, prevTimer - 1));
+      }, 1000);
       return () => clearInterval(interval);
-    } else {
-      setShowResend(true);
     }
   }, [timer]);
 
@@ -91,10 +88,12 @@ const VerifyOTP = () => {
         </LinearGradient>
       </TouchableOpacity>
 
-      {!showResend ? (
+      {timer > 0 ? (
         <Text style={styles.resendTimer}>Send again in {timer} seconds</Text>
       ) : (
-        <TouchableOpacity style={styles.resendButtonContainer}>
+        <TouchableOpacity
+          style={styles.resendButtonContainer}
+          onPress={() => setTimer(10)}>
           <Text style={styles.resendButtonText}>Resend Code</Text>
         </TouchableOpacity>
       )}
