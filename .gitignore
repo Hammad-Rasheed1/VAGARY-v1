@@ -72,3 +72,14 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Local environment, credentials and generated releases
+.env
+.env.*
+!.env.example
+*.jks
+*.p12
+*.mobileprovision
+*.keystore.old
+**/android/.kotlin/
+**/android/app/release/
