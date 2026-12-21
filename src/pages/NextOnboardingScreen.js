@@ -10,7 +10,7 @@ const NextOnboardingScreen = () => {
     <View style={styles.container}>
       <View style={styles.imageContainer}>
         <Image
-          source={require('C:/Projects/ReactNative/vagary/src/utls/compare-prices.png')} // Update this with your actual image path
+          source={require('../utls/compare-prices.png')} // Update this with your actual image path
           style={styles.image}
           resizeMode="contain"
         />
@@ -42,7 +42,7 @@ const NextOnboardingScreen = () => {
             end={{x: 1.0, y: 0.5}}
             style={styles.nextButton}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/next-icon.png')} // Update with your actual icon path
+              source={require('../utls/next-icon.png')} // Update with your actual icon path
               style={styles.nextIcon}
             />
           </LinearGradient>

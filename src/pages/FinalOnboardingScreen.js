@@ -10,7 +10,7 @@ const FinalOnboardingScreen = () => {
     <View style={styles.container}>
       <View style={styles.imageContainer}>
         <Image
-          source={require('C:/Projects/ReactNative/vagary/src/utls/smart-shopping.png')} // Update this with your actual image path
+          source={require('../utls/smart-shopping.png')} // Update this with your actual image path
           style={styles.image}
           resizeMode="contain"
         />

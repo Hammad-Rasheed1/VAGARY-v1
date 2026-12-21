@@ -21,13 +21,13 @@ const SignUp = () => {
           style={styles.backButton}
           onPress={() => navigation.goBack()}>
           <Image
-            source={require('C:/Projects/ReactNative/vagary/src/utls/back-icon.png')} // Update with your actual back icon path
+            source={require('../utls/back-icon.png')} // Update with your actual back icon path
             style={styles.backIcon}
           />
         </TouchableOpacity>
 
         <Image
-          source={require('C:/Projects/ReactNative/vagary/src/utls/LOGO.png')} // Replace with your splash logo image path
+          source={require('../utls/LOGO.png')} // Replace with your splash logo image path
           style={styles.logo}
           resizeMode="contain"
         />
@@ -38,7 +38,7 @@ const SignUp = () => {
           <Text style={styles.inputLabel}>Full Name</Text>
           <View style={styles.inputWrapper}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/name-icon.png')} // Update with your actual icon path
+              source={require('../utls/name-icon.png')} // Update with your actual icon path
               style={styles.inputIcon}
             />
             <TextInput
@@ -53,7 +53,7 @@ const SignUp = () => {
           <Text style={styles.inputLabel}>Phone Number</Text>
           <View style={styles.inputWrapper}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/phone-icon.png')} // Update with your actual icon path
+              source={require('../utls/phone-icon.png')} // Update with your actual icon path
               style={styles.inputIcon}
             />
             <TextInput
@@ -69,7 +69,7 @@ const SignUp = () => {
           <Text style={styles.inputLabel}>Home Address</Text>
           <View style={styles.inputWrapper}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/address-icon.jpg')} // Update with your actual icon path
+              source={require('../utls/address-icon.jpg')} // Update with your actual icon path
               style={styles.inputIcon}
             />
             <TextInput
@@ -84,7 +84,7 @@ const SignUp = () => {
           <Text style={styles.inputLabel}>Work Address (Optional)</Text>
           <View style={styles.inputWrapper}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/address-icon.jpg')} // Update with your actual icon path
+              source={require('../utls/address-icon.jpg')} // Update with your actual icon path
               style={styles.inputIcon}
             />
             <TextInput
@@ -99,7 +99,7 @@ const SignUp = () => {
           <Text style={styles.inputLabel}>Email Address</Text>
           <View style={styles.inputWrapper}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/email-icon.png')} // Update with your actual icon path
+              source={require('../utls/email-icon.png')} // Update with your actual icon path
               style={styles.inputIcon}
             />
             <TextInput
@@ -114,7 +114,7 @@ const SignUp = () => {
           <Text style={styles.inputLabel}>Password</Text>
           <View style={styles.inputWrapper}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/password-icon.png')} // Update with your actual icon path
+              source={require('../utls/password-icon.png')} // Update with your actual icon path
               style={styles.inputIcon}
             />
             <TextInput
@@ -130,7 +130,7 @@ const SignUp = () => {
           <Text style={styles.inputLabel}>Confirm Password</Text>
           <View style={styles.inputWrapper}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/password-icon.png')} // Update with your actual icon path
+              source={require('../utls/password-icon.png')} // Update with your actual icon path
               style={styles.inputIcon}
             />
             <TextInput

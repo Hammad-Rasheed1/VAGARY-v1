@@ -19,7 +19,7 @@ const ForgotPassword = () => {
         style={styles.backButton}
         onPress={() => navigation.goBack()}>
         <Image
-          source={require('C:/Projects/ReactNative/vagary/src/utls/back-icon.png')} // Update with your actual back icon path
+          source={require('../utls/back-icon.png')} // Update with your actual back icon path
           style={styles.backIcon}
         />
       </TouchableOpacity>
@@ -33,7 +33,7 @@ const ForgotPassword = () => {
         <Text style={styles.inputLabel}>Email Address</Text>
         <View style={styles.inputWrapper}>
           <Image
-            source={require('C:/Projects/ReactNative/vagary/src/utls/email-icon.png')} // Update with your actual email icon path
+            source={require('../utls/email-icon.png')} // Update with your actual email icon path
             style={styles.inputIcon}
           />
           <TextInput

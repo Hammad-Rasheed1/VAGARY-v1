@@ -14,7 +14,7 @@ const SplashScreen = ({navigation}) => {
   return (
     <View style={styles.container}>
       <Image
-        source={require('C:/Projects/ReactNative/vagary/src/utls/LOGO.png')} // Replace with your splash logo image path
+        source={require('../utls/LOGO.png')} // Replace with your splash logo image path
         style={styles.logo}
       />
     </View>

@@ -32,7 +32,7 @@ const VerifyOTP = () => {
         style={styles.backButton}
         onPress={() => navigation.goBack()}>
         <Image
-          source={require('C:/Projects/ReactNative/vagary/src/utls/back-icon.png')} // Update with your actual back icon path
+          source={require('../utls/back-icon.png')} // Update with your actual back icon path
           style={styles.backIcon}
         />
       </TouchableOpacity>

@@ -19,13 +19,13 @@ const SignIn = () => {
         style={styles.backButton}
         onPress={() => navigation.goBack()}>
         <Image
-          source={require('C:/Projects/ReactNative/vagary/src/utls/back-icon.png')} // Update with your actual back icon path
+          source={require('../utls/back-icon.png')} // Update with your actual back icon path
           style={styles.backIcon}
         />
       </TouchableOpacity>
 
       <Image
-        source={require('C:/Projects/ReactNative/vagary/src/utls/LOGO.png')} // Replace with your splash logo image path
+        source={require('../utls/LOGO.png')} // Replace with your splash logo image path
         style={styles.logo}
         resizeMode="contain"
       />
@@ -39,7 +39,7 @@ const SignIn = () => {
         <Text style={styles.inputLabel}>Email Address</Text>
         <View style={styles.inputWrapper}>
           <Image
-            source={require('C:/Projects/ReactNative/vagary/src/utls/email-icon.png')} // Update with your actual email icon path
+            source={require('../utls/email-icon.png')} // Update with your actual email icon path
             style={styles.inputIcon}
           />
           <TextInput
@@ -54,7 +54,7 @@ const SignIn = () => {
         <Text style={styles.inputLabel}>Password</Text>
         <View style={styles.inputWrapper}>
           <Image
-            source={require('C:/Projects/ReactNative/vagary/src/utls/password-icon.png')} // Update with your actual password icon path
+            source={require('../utls/password-icon.png')} // Update with your actual password icon path
             style={styles.inputIcon}
           />
           <TextInput
@@ -65,7 +65,7 @@ const SignIn = () => {
           />
           <TouchableOpacity>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/eye-icon.png')} // Update with your actual eye icon path
+              source={require('../utls/eye-icon.png')} // Update with your actual eye icon path
               style={styles.eyeIcon}
             />
           </TouchableOpacity>
@@ -90,14 +90,14 @@ const SignIn = () => {
       <View style={styles.socialLoginContainer}>
         <TouchableOpacity style={styles.socialButton}>
           <Image
-            source={require('C:/Projects/ReactNative/vagary/src/utls/google-icon.png')} // Update with your actual Google icon path
+            source={require('../utls/google-icon.png')} // Update with your actual Google icon path
             style={styles.socialIcon}
           />
           <Text style={styles.socialButtonText}>Google</Text>
         </TouchableOpacity>
         <TouchableOpacity style={styles.socialButton}>
           <Image
-            source={require('C:/Projects/ReactNative/vagary/src/utls/apple-icon.png')} // Update with your actual Apple icon path
+            source={require('../utls/apple-icon.png')} // Update with your actual Apple icon path
             style={styles.socialIcon}
           />
           <Text style={styles.socialButtonText}>Apple</Text>

@@ -32,7 +32,7 @@ const ResetPassword = () => {
         style={styles.backButton}
         onPress={() => navigation.goBack()}>
         <Image
-          source={require('C:/Projects/ReactNative/vagary/src/utls/back-icon.png')} // Update with your actual back icon path
+          source={require('../utls/back-icon.png')} // Update with your actual back icon path
           style={styles.backIcon}
         />
       </TouchableOpacity>
@@ -44,7 +44,7 @@ const ResetPassword = () => {
         <Text style={styles.inputLabel}>New Password</Text>
         <View style={styles.inputWrapper}>
           <Image
-            source={require('C:/Projects/ReactNative/vagary/src/utls/password-icon.png')} // Update with your actual password icon path
+            source={require('../utls/password-icon.png')} // Update with your actual password icon path
             style={styles.inputIcon}
           />
           <TextInput
@@ -55,7 +55,7 @@ const ResetPassword = () => {
           />
           <TouchableOpacity>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/eye-icon.png')} // Update with your actual eye icon path
+              source={require('../utls/eye-icon.png')} // Update with your actual eye icon path
               style={styles.eyeIcon}
             />
           </TouchableOpacity>
@@ -66,7 +66,7 @@ const ResetPassword = () => {
         <Text style={styles.inputLabel}>Confirm Password</Text>
         <View style={styles.inputWrapper}>
           <Image
-            source={require('C:/Projects/ReactNative/vagary/src/utls/password-icon.png')} // Update with your actual password icon path
+            source={require('../utls/password-icon.png')} // Update with your actual password icon path
             style={styles.inputIcon}
           />
           <TextInput
@@ -77,7 +77,7 @@ const ResetPassword = () => {
           />
           <TouchableOpacity>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/eye-icon.png')} // Update with your actual eye icon path
+              source={require('../utls/eye-icon.png')} // Update with your actual eye icon path
               style={styles.eyeIcon}
             />
           </TouchableOpacity>
@@ -100,7 +100,7 @@ const ResetPassword = () => {
         <View style={styles.modalOverlay}>
           <View style={styles.modalContainer}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/success-icon.png')} // Update with your success icon path
+              source={require('../utls/success-icon.png')} // Update with your success icon path
               style={styles.modalIcon}
             />
             <Text style={styles.modalTitle}>Password Updated</Text>

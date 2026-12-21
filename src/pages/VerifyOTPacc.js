@@ -44,7 +44,7 @@ const VerifyOTPacc = () => {
         style={styles.backButton}
         onPress={() => navigation.goBack()}>
         <Image
-          source={require('C:/Projects/ReactNative/vagary/src/utls/back-icon.png')} // Update with your actual back icon path
+          source={require('../utls/back-icon.png')} // Update with your actual back icon path
           style={styles.backIcon}
         />
       </TouchableOpacity>
@@ -97,7 +97,7 @@ const VerifyOTPacc = () => {
         <View style={styles.modalContainer}>
           <View style={styles.modalContent}>
             <Image
-              source={require('C:/Projects/ReactNative/vagary/src/utls/success-icon.png')} // Update with your actual icon path
+              source={require('../utls/success-icon.png')} // Update with your actual icon path
               style={styles.successIcon}
             />
             <Text style={styles.modalTitle}>Account Created Successfully.</Text>
